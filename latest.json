@@ -1,6 +1,7 @@
 {
-  "version": "7.1.0",
+  "version": "7.2.0",
   "maintenance": false,
   "notes": "12/29/2025 Resolved an issue causing file-download failures when changing vault environments. "
 }
+
 
